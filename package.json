@@ -1,0 +1,40 @@
+{
+  "author": "DanielVerse",
+  "bin": {
+    "agentspend-guard-mcp-server": "index.js"
+  },
+  "description": "Free MCP server for AI agent cost control: analyze usage logs, per-agent/team/model attribution, budget-cap alerts, runaway-loop detection, forecasts and savings actions. Log analysis only.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "lib/core.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://agentspend-guard-demo.pages.dev/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "finops",
+    "cost-control",
+    "budget-caps",
+    "llm-costs"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "mcpName": "io.github.danielpanda19960118/agentspend-guard-mcp",
+  "name": "agentspend-guard-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielpanda19960118/agentspend-guard-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "version": "1.0.0"
+}

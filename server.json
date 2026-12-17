@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Analyze agent usage logs: cost attribution, budget caps, runaway loops, forecasts, savings actions.",
+  "name": "io.github.danielpanda19960118/agentspend-guard-mcp",
+  "packages": [
+    {
+      "identifier": "agentspend-guard-mcp-server",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/danielpanda19960118/agentspend-guard-mcp"
+  },
+  "title": "AgentSpend Guard Cost Caps",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentspend-guard-demo.pages.dev/"
+}
